@@ -1,0 +1,17 @@
+{
+  "name": "eDAC Terminal — Simulator Educațional",
+  "short_name": "eDAC Terminal",
+  "description": "Sistem integrat de interogare baze de date, Ro CEI Reader și documente operative - Uz educațional",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
